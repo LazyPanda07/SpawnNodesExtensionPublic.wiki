@@ -1,5 +1,6 @@
 ## Information
 Adds additional hotkeys for nodes spawning  
+All hotkeys combines with left click   
 [Video demonstration](https://youtu.be/6zqU7C8T_WA)
 
 ## Nodes
