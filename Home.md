@@ -17,3 +17,14 @@ Adds additional hotkeys for nodes spawning
 ![image](https://user-images.githubusercontent.com/40473939/235675238-68ba923d-4d68-4a24-b062-7d58fb3f29ba.png)
 * ```PreConstruct Node(User Widget)``` - Shift + Alt + C  
 ![image](https://user-images.githubusercontent.com/40473939/235675293-782cf9fa-a446-47b0-84c4-ab4f17ab9729.png)
+
+## Remapping Hotkeys
+* Open Project Settings  
+![image](https://user-images.githubusercontent.com/40473939/235683273-a9d892c8-b428-43d9-94ed-f76cb87e32eb.png)
+* Scroll down to Plugins section  
+![image](https://user-images.githubusercontent.com/40473939/235683356-01328540-2f71-4a6f-84d8-8e97b8937925.png)
+* Select ```Spawn Nodes Extension```  
+![image](https://user-images.githubusercontent.com/40473939/235683467-5f38bd63-3be0-46f1-8cd1-24c34deeff88.png)
+* Remap hotkeys  
+![image](https://user-images.githubusercontent.com/40473939/235683576-dcb0439e-e328-4b07-a7ac-0c976c78dbc9.png)
+* Reload Unreal Engine Editor
