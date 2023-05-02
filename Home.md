@@ -1,5 +1,6 @@
 ## Information
-Adds additional hotkeys for nodes spawning
+Adds additional hotkeys for nodes spawning  
+[Video demonstration](https://youtu.be/6zqU7C8T_WA)
 
 ## Nodes
 * ```Bool Not Node``` - Shift + N  
