@@ -1,4 +1,4 @@
-# Information
+## Information
 Adds additional hotkeys for nodes spawning
 
 ## Nodes
