@@ -2,6 +2,7 @@
 Adds additional hotkeys for nodes spawning  
 All hotkeys combines with left click   
 [Video demonstration](https://youtu.be/6zqU7C8T_WA)
+Hotkeys settings saved in _Saved/Config/*Editor/EditorPerProjectUserSettings.ini_.
 
 ## Nodes
 * ```Bool Not Node``` - Shift + N  
