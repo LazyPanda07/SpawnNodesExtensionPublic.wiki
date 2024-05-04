@@ -20,6 +20,12 @@ Class Path formed as ```/Script/{Module name}.{Class name}:{Function name}```
 ![image](https://github.com/LazyPanda07/SpawnNodesExtensionPublic/assets/40473939/d064ae23-457d-4bf5-8fb0-a167d0f0c177)
 * Result: ```/Script/JSONExtension.JSONBlueprintsExtensionLibrary:size```
 
+### Notes
+If your node hasn't ```FunctionReference``` you can copy ```Class```
+![image](https://github.com/LazyPanda07/SpawnNodesExtensionPublic/assets/40473939/3a071eed-e0eb-4cbd-8ae5-925ff2ea477f)
+* Copy ```Class```
+* Result: ```/Script/AsyncBlueprintsExtensionUncooked.K2Node_CreateAsyncTask```
+
 ## Example
 Create custom hotkey for `Multi Box Trace For Objects` function  
 ![image](https://github.com/LazyPanda07/SpawnNodesExtensionPublic/assets/40473939/7d62b5d1-c7fe-4d84-b68b-c4f4574f3ee5)
